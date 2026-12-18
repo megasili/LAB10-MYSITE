@@ -28,44 +28,65 @@ header {
 }
 
 #myAddress {
-
+    font-style: italic;
+    font-size: 16px;
+    line-height: 1.5;
 }
 
 #myAddress h2 {
-
+    color: #4A2C2C;
+    margin-bottom: 8px;
 }
 
 /* Navigation */
 .main-navigation {
+    display: flex;
+    gap: 20px;
+    padding: 12px 0;
 
 }
 
 .main-navigation a {
+    text-decoration:none; 
+    fone-weight: bold;
+    color: #7587A1;
 
 }
 
 .main-navigation a:hover {
+    color: #0D240D;
+    text-decoration: underline;
 
 }
 
 /* Main content */
 main {
+    width: 80%;
+    margin: 20px auto;
 
 }
 
 /* Sections */
 section {
+    backround-color: #FF0000;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radious: none;
+    border-left: 4px solid #000000;
 
 }
 
 /* Section headings */
 .highlighted {
+    color: #FF0000;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 8px;
 
 }
 
 /* Lists */
 ul {
-
+    line-height: 1.8;
 }
 
 /* Tables */
@@ -78,5 +99,8 @@ table, td, th {
 
 /* Footer */
 footer {
-
+    backround-color: #2c3c50;
+    color: #000000;
+    padding: 15px;
+    text-align: center;
 }
